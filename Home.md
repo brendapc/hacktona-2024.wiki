@@ -1,4 +1,4 @@
-# Esta e a Wiki do Projeto Local Help
+# Esta e a Wiki do Projeto Local Helphttps://github.com/brendapc/hacktona-2024/wiki/Home/_history
 
 ***
 
@@ -39,14 +39,12 @@ No backend decidimos utlizar Go Language juntamente com framework Gin e SQL Boil
 1. Clonar o Repositório
 Primeiro, clone o repositório do projeto em sua máquina local:
 
-bash
-Copy code
+
 git clone https://github.com/seu-usuario/local-help.git
 2. Configurar as Variáveis de Ambiente
 Certifique-se de configurar as variáveis de ambiente necessárias para o funcionamento da aplicação. Crie um arquivo .env na raiz do projeto e adicione as seguintes variáveis (substitua os valores conforme necessário):
 
-env
-Copy code
+
 # Configurações do Banco de Dados
 ![image](https://github.com/user-attachments/assets/85cddfaa-0e52-4761-b594-c19e880386bc)
 
