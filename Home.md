@@ -65,33 +65,28 @@ API_PORT=8080
 3. Subir os Containers com Docker
 A aplicação utiliza Docker para gerenciar o ambiente de desenvolvimento. Para iniciar os containers, utilize o comando:
 
-bash
-Copy code
+
 docker-compose up --build
 Este comando irá construir as imagens necessárias e iniciar os containers do banco de dados e da aplicação.
 
 4. Rodar as Migrações do Banco de Dados
 Para garantir que o banco de dados esteja atualizado com as tabelas e colunas necessárias, rode as migrações:
 
-bash
-Copy code
+
 docker-compose exec app goose -dir ./infrastructure/database/migrations postgres "host=$DB_HOST port=$DB_PORT user=$DB_USER password=$DB_PASSWORD dbname=$DB_NAME sslmode=disable" up
 5. Acessar a Aplicação
 Após levantar os containers e aplicar as migrações, a aplicação estará disponível para acesso. Você pode acessar o frontend no endereço:
 
-bash
-Copy code
+
 http://localhost:3000
 E o backend estará rodando na porta especificada no .env, normalmente:
 
-bash
-Copy code
+
 http://localhost:8080
 6. Testar Endpoints da API
 Você pode testar os endpoints da API utilizando ferramentas como Postman ou cURL. Por exemplo, para testar o endpoint de login, você pode fazer uma requisição POST para:
 
-bash
-Copy code
+
 POST http://localhost:8080/api/v1/login
 Com um corpo de requisição JSON contendo as credenciais do usuário.
 
