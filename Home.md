@@ -48,6 +48,9 @@ Certifique-se de configurar as variáveis de ambiente necessárias para o funcio
 env
 Copy code
 # Configurações do Banco de Dados
+![image](https://github.com/user-attachments/assets/85cddfaa-0e52-4761-b594-c19e880386bc)
+
+
 DB_HOST=db
 DB_PORT=5432
 DB_USER=admin
